@@ -1,0 +1,1521 @@
+<!DOCTYPE html>
+<html lang="th" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>FIGHTING EDITION 🔥 แผนพิชิตอันดับ 1 นักวิชาการสรรพสามิตปฏิบัติการ</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* Fighting Dark Mode (Default) */
+      --bg: #070b14;
+      --surface: #111827;
+      --surface-elevated: #182235;
+      --surface-soft: #0d1424;
+      --text: #f8fafc;
+      --text-muted: #94a3b8;
+      --border: #243047;
+      --border-strong: #334155;
+
+      --fire-1: #ef4444;
+      --fire-2: #f97316;
+      --gold: #fbbf24;
+      --gold-dim: rgba(251, 191, 36, 0.16);
+      --success: #10b981;
+      --success-bg: rgba(16, 185, 129, 0.12);
+      --success-border: rgba(16, 185, 129, 0.45);
+      --success-text: #6ee7b7;
+
+      --milestone: #f43f5e;
+      --phase1: #3b82f6;
+      --phase2: #14b8a6;
+      --phase3: #a855f7;
+      --phase4: #f59e0b;
+
+      --radius: 16px;
+      --shadow: 0 8px 28px rgba(0, 0, 0, 0.45);
+    }
+
+    [data-theme="light"] {
+      --bg: #f1f5f9;
+      --surface: #ffffff;
+      --surface-elevated: #f8fafc;
+      --surface-soft: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+      --border-strong: #cbd5e1;
+      --success-bg: #ecfdf5;
+      --success-border: #6ee7b7;
+      --success-text: #047857;
+      --shadow: 0 4px 18px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      font-family: 'IBM Plex Sans Thai', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+      padding-bottom: 92px;
+      transition: background 0.25s, color 0.25s;
+    }
+
+    .container {
+      max-width: 880px;
+      margin: 0 auto;
+    }
+
+    /* Fighting Hero */
+    .hero {
+      background:
+        radial-gradient(circle at 90% 10%, rgba(239, 68, 68, 0.32) 0%, transparent 45%),
+        radial-gradient(circle at 12% 95%, rgba(245, 158, 11, 0.22) 0%, transparent 45%),
+        linear-gradient(145deg, #090d18 0%, #141b2d 55%, #1f1224 100%);
+      color: #ffffff;
+      padding: 20px 16px 26px;
+      border-bottom: 1px solid rgba(249, 115, 22, 0.35);
+      border-bottom-left-radius: 26px;
+      border-bottom-right-radius: 26px;
+      box-shadow: 0 12px 36px rgba(0, 0, 0, 0.55);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+      gap: 8px;
+    }
+
+    .badge-fighting {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: linear-gradient(90deg, rgba(239, 68, 68, 0.25), rgba(249, 115, 22, 0.25));
+      border: 1px solid rgba(249, 115, 22, 0.65);
+      color: #fde68a;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      box-shadow: 0 0 16px rgba(249, 115, 22, 0.25);
+    }
+
+    .theme-btn {
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      color: #f8fafc;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 11px;
+      border-radius: 999px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .hero-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .hero h1 {
+      margin: 0;
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.3;
+      background: linear-gradient(90deg, #ffffff 0%, #fde68a 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .hero-sub {
+      margin: 5px 0 0;
+      font-size: 12.5px;
+      color: #cbd5e1;
+    }
+
+    .countdown-box {
+      background: linear-gradient(160deg, rgba(239, 68, 68, 0.22), rgba(15, 23, 42, 0.7));
+      border: 1px solid rgba(239, 68, 68, 0.5);
+      border-radius: 16px;
+      padding: 10px 14px;
+      text-align: center;
+      min-width: 88px;
+      flex-shrink: 0;
+      box-shadow: 0 0 20px rgba(239, 68, 68, 0.18);
+    }
+
+    .countdown-num {
+      font-size: 26px;
+      font-weight: 700;
+      color: #fbbf24;
+      line-height: 1.05;
+    }
+
+    .countdown-lbl {
+      font-size: 11px;
+      color: #fecaca;
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    /* Warrior Rank & Power Bar */
+    .power-card {
+      background: rgba(15, 23, 42, 0.62);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 18px;
+      padding: 14px 16px;
+      backdrop-filter: blur(10px);
+    }
+
+    .rank-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .rank-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #fcd34d;
+    }
+
+    .streak-pill {
+      background: rgba(249, 115, 22, 0.2);
+      border: 1px solid rgba(249, 115, 22, 0.45);
+      color: #fdba74;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .progress-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 7px;
+      font-size: 12.5px;
+      color: #cbd5e1;
+    }
+
+    .progress-pct {
+      font-size: 20px;
+      font-weight: 700;
+      color: #34d399;
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 11px;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: linear-gradient(90deg, #ef4444 0%, #f59e0b 50%, #10b981 100%);
+      border-radius: 999px;
+      transition: width 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      box-shadow: 0 0 14px rgba(245, 158, 11, 0.55);
+    }
+
+    .phase-mini-stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .mini-stat {
+      background: rgba(2, 6, 23, 0.55);
+      border: 1px solid rgba(148, 163, 184, 0.16);
+      border-radius: 12px;
+      padding: 7px 6px;
+      text-align: center;
+    }
+
+    .mini-stat-title {
+      font-size: 10.5px;
+      color: #94a3b8;
+    }
+
+    .mini-stat-val {
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+
+    /* Quote Bar */
+    .quote-banner {
+      margin-top: 12px;
+      background: rgba(245, 158, 11, 0.1);
+      border: 1px dashed rgba(251, 191, 36, 0.4);
+      border-radius: 12px;
+      padding: 9px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      font-size: 12.5px;
+      color: #fef3c7;
+    }
+
+    .quote-refresh {
+      background: rgba(251, 191, 36, 0.18);
+      border: none;
+      color: #fde68a;
+      border-radius: 8px;
+      padding: 5px 8px;
+      font-size: 12px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    /* Main Layout */
+    .main {
+      padding: 16px 14px 0;
+    }
+
+    .section-label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--gold);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      margin: 0 0 8px 4px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    /* Focus Battle Timer */
+    .timer-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 14px 16px;
+      margin-bottom: 16px;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .timer-left {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .timer-display {
+      font-size: 26px;
+      font-weight: 700;
+      font-variant-numeric: tabular-nums;
+      color: var(--gold);
+      min-width: 82px;
+    }
+
+    .timer-presets {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .preset-btn {
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-strong);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 11.5px;
+      font-weight: 600;
+      padding: 5px 9px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    .preset-btn.active {
+      border-color: var(--fire-2);
+      color: #fdba74;
+      background: rgba(249, 115, 22, 0.16);
+    }
+
+    .timer-controls {
+      display: flex;
+      gap: 6px;
+    }
+
+    .btn-timer-start {
+      background: linear-gradient(90deg, #ef4444, #f97316);
+      color: #ffffff;
+      border: none;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 8px 14px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    .btn-timer-reset {
+      background: var(--surface-elevated);
+      color: var(--text-muted);
+      border: 1px solid var(--border-strong);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 8px 11px;
+      border-radius: 10px;
+      cursor: pointer;
+    }
+
+    /* Today's Mission Card */
+    .today-section {
+      margin-bottom: 18px;
+    }
+
+    .today-card {
+      background: linear-gradient(155deg, #1b1626 0%, #111827 70%);
+      border: 2px solid #f97316;
+      border-radius: 20px;
+      padding: 16px;
+      box-shadow: 0 8px 28px rgba(249, 115, 22, 0.18);
+      margin-bottom: 10px;
+    }
+
+    [data-theme="light"] .today-card {
+      background: linear-gradient(180deg, #ffffff 0%, #fff7ed 100%);
+    }
+
+    .today-card.done {
+      background: linear-gradient(155deg, #0b241d 0%, #111827 75%);
+      border-color: var(--success);
+      box-shadow: 0 8px 26px rgba(16, 185, 129, 0.16);
+    }
+
+    [data-theme="light"] .today-card.done {
+      background: linear-gradient(180deg, #ffffff 0%, #ecfdf5 100%);
+    }
+
+    .today-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 7px;
+      margin-bottom: 9px;
+    }
+
+    .today-pill {
+      background: linear-gradient(90deg, #ef4444, #f97316);
+      color: #ffffff;
+      font-size: 11.5px;
+      font-weight: 700;
+      padding: 3px 10px;
+      border-radius: 999px;
+    }
+
+    .today-card.done .today-pill {
+      background: var(--success);
+    }
+
+    .today-title {
+      font-size: 17px;
+      font-weight: 700;
+      margin: 0 0 6px;
+      color: var(--text);
+    }
+
+    .today-desc {
+      font-size: 13.5px;
+      color: var(--text-muted);
+      margin: 0 0 14px;
+    }
+
+    .btn-today-toggle {
+      width: 100%;
+      padding: 14px 16px;
+      border-radius: 13px;
+      border: none;
+      font-family: inherit;
+      font-size: 15px;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(90deg, #ef4444 0%, #f97316 100%);
+      color: #ffffff;
+      box-shadow: 0 6px 18px rgba(239, 68, 68, 0.35);
+      transition: transform 0.12s, filter 0.2s;
+    }
+
+    .btn-today-toggle:active {
+      transform: scale(0.98);
+    }
+
+    .today-card.done .btn-today-toggle {
+      background: var(--success);
+      box-shadow: 0 6px 18px rgba(16, 185, 129, 0.3);
+    }
+
+    /* Filter Panel */
+    .filter-panel {
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 14px;
+      box-shadow: var(--shadow);
+      margin-bottom: 16px;
+      border: 1px solid var(--border);
+    }
+
+    .search-row {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .search-input {
+      flex: 1;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      font-family: inherit;
+      font-size: 14px;
+      background: var(--surface-soft);
+      color: var(--text);
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .search-input::placeholder {
+      color: var(--text-muted);
+    }
+
+    .search-input:focus {
+      border-color: var(--fire-2);
+    }
+
+    .chip-scroll {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      margin-bottom: 10px;
+      scrollbar-width: none;
+    }
+    .chip-scroll::-webkit-scrollbar { display: none; }
+
+    .chip {
+      flex-shrink: 0;
+      padding: 7px 13px;
+      border-radius: 999px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-elevated);
+      color: var(--text-muted);
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .chip.active {
+      background: linear-gradient(90deg, #ef4444, #f97316);
+      color: #ffffff;
+      border-color: transparent;
+    }
+    .chip[data-cat="milestone"].active { background: var(--milestone); }
+    .chip[data-cat="phase1"].active { background: var(--phase1); }
+    .chip[data-cat="phase2"].active { background: var(--phase2); }
+    .chip[data-cat="phase3"].active { background: var(--phase3); }
+    .chip[data-cat="phase4"].active { background: var(--phase4); }
+
+    .status-row {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 6px;
+      background: var(--surface-soft);
+      padding: 4px;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+    }
+
+    .status-btn {
+      padding: 8px 6px;
+      border: none;
+      border-radius: 9px;
+      background: transparent;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      transition: all 0.15s;
+    }
+
+    .status-btn.active {
+      background: var(--surface-elevated);
+      color: var(--text);
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+    }
+
+    /* Month Divider */
+    .month-group-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      margin: 20px 4px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .month-count {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--gold);
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      padding: 2px 10px;
+      border-radius: 999px;
+    }
+
+    /* Task Cards */
+    .task-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .task-card {
+      background: var(--surface);
+      border-radius: var(--radius);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--phase1);
+      padding: 14px;
+      box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
+      transition: all 0.2s;
+    }
+
+    .task-card.cat-milestone {
+      border-left-color: var(--milestone);
+      background: linear-gradient(90deg, rgba(244, 63, 94, 0.12) 0%, var(--surface) 28%);
+    }
+    .task-card.cat-phase1 { border-left-color: var(--phase1); }
+    .task-card.cat-phase2 { border-left-color: var(--phase2); }
+    .task-card.cat-phase3 { border-left-color: var(--phase3); }
+    .task-card.cat-phase4 { border-left-color: var(--phase4); }
+
+    .task-card.is-done {
+      background: var(--success-bg);
+      border-color: var(--success-border);
+      border-left-color: var(--success);
+    }
+
+    .task-main {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .check-btn {
+      flex-shrink: 0;
+      width: 36px;
+      height: 36px;
+      border-radius: 11px;
+      border: 2px solid var(--border-strong);
+      background: var(--surface-soft);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      margin-top: 2px;
+      transition: all 0.15s;
+      color: transparent;
+      font-size: 18px;
+      font-weight: 700;
+    }
+
+    .check-btn:active {
+      transform: scale(0.9);
+    }
+
+    .task-card.is-done .check-btn {
+      background: var(--success);
+      border-color: var(--success);
+      color: #ffffff;
+      box-shadow: 0 0 12px rgba(16, 185, 129, 0.45);
+    }
+
+    .task-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .task-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+
+    .date-badge {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--text);
+      background: var(--surface-elevated);
+      border: 1px solid var(--border-strong);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .task-card.is-today-row .date-badge {
+      background: linear-gradient(90deg, #ef4444, #f97316);
+      border-color: transparent;
+      color: #ffffff;
+    }
+
+    .time-badge {
+      font-size: 11.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      background: var(--surface-soft);
+      padding: 2px 8px;
+      border-radius: 6px;
+    }
+
+    .phase-badge {
+      font-size: 11px;
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 6px;
+      color: #ffffff;
+    }
+    .bg-milestone { background: var(--milestone); }
+    .bg-phase1 { background: var(--phase1); }
+    .bg-phase2 { background: var(--phase2); }
+    .bg-phase3 { background: var(--phase3); }
+    .bg-phase4 { background: var(--phase4); }
+
+    .task-title {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--text);
+      margin: 0 0 4px;
+      word-break: break-word;
+    }
+
+    .task-card.is-done .task-title {
+      text-decoration: line-through;
+      color: var(--success-text);
+      opacity: 0.9;
+    }
+
+    .task-desc {
+      font-size: 13px;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .task-card.is-done .task-desc {
+      color: var(--success-text);
+      opacity: 0.78;
+    }
+
+    .task-actions {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-top: 10px;
+      padding-top: 9px;
+      border-top: 1px dashed var(--border);
+      gap: 8px;
+    }
+
+    .task-card.is-done .task-actions {
+      border-top-color: var(--success-border);
+    }
+
+    .note-btn {
+      background: transparent;
+      border: none;
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text-muted);
+      cursor: pointer;
+      padding: 5px 8px;
+      border-radius: 8px;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .note-btn:hover {
+      background: rgba(148, 163, 184, 0.12);
+      color: var(--text);
+    }
+
+    .done-pill-btn {
+      border: 1px solid var(--border-strong);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 700;
+      padding: 6px 14px;
+      border-radius: 999px;
+      cursor: pointer;
+      background: var(--surface-elevated);
+      color: var(--text);
+      transition: all 0.15s;
+    }
+
+    .task-card.is-done .done-pill-btn {
+      background: var(--success);
+      border-color: var(--success);
+      color: #ffffff;
+    }
+
+    /* Note Box */
+    .note-box {
+      margin-top: 8px;
+      display: none;
+    }
+    .note-box.open { display: block; }
+
+    .note-input {
+      width: 100%;
+      padding: 10px 12px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border-strong);
+      font-family: inherit;
+      font-size: 13px;
+      resize: vertical;
+      min-height: 58px;
+      background: var(--surface-soft);
+      color: var(--text);
+    }
+
+    .note-input:focus {
+      outline: none;
+      border-color: var(--gold);
+    }
+
+    .saved-note-preview {
+      margin-top: 8px;
+      padding: 7px 10px;
+      background: rgba(245, 158, 11, 0.14);
+      border: 1px solid rgba(251, 191, 36, 0.4);
+      border-radius: 8px;
+      font-size: 12.5px;
+      color: #fde68a;
+    }
+
+    [data-theme="light"] .saved-note-preview {
+      background: #fefce8;
+      color: #854d0e;
+    }
+
+    /* Tools Footer */
+    .tools-card {
+      margin-top: 24px;
+      background: var(--surface);
+      border-radius: var(--radius);
+      padding: 16px;
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow);
+    }
+
+    .tools-title {
+      font-size: 14px;
+      font-weight: 700;
+      margin: 0 0 10px;
+    }
+
+    .tools-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+
+    .tool-btn {
+      padding: 10px 8px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border);
+      background: var(--surface-elevated);
+      font-family: inherit;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--text);
+      cursor: pointer;
+      text-align: center;
+    }
+
+    .tool-btn.danger {
+      color: #fda4af;
+      border-color: rgba(244, 63, 94, 0.4);
+      background: rgba(244, 63, 94, 0.12);
+    }
+
+    [data-theme="light"] .tool-btn.danger {
+      color: #dc2626;
+      background: #fef2f2;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 40px 20px;
+      color: var(--text-muted);
+      background: var(--surface);
+      border-radius: var(--radius);
+      border: 1px dashed var(--border-strong);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 22px;
+      left: 50%;
+      transform: translateX(-50%) translateY(80px);
+      background: linear-gradient(90deg, #1e293b, #0f172a);
+      border: 1px solid rgba(251, 191, 36, 0.5);
+      color: #fef3c7;
+      padding: 12px 20px;
+      border-radius: 999px;
+      font-size: 13.5px;
+      font-weight: 600;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.55);
+      opacity: 0;
+      transition: all 0.3s cubic-bezier(0.22, 1, 0.36, 1);
+      z-index: 100;
+      white-space: nowrap;
+      max-width: 92vw;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .toast.show {
+      transform: translateX(-50%) translateY(0);
+      opacity: 1;
+    }
+
+    @media (min-width: 640px) {
+      .hero { padding: 26px 24px 30px; }
+      .hero h1 { font-size: 25px; }
+      .main { padding: 20px 20px 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header class="hero">
+    <div class="container">
+      <div class="hero-bar">
+        <div class="badge-fighting">🔥 FIGHTING EDITION • ROAD TO #1</div>
+        <button class="theme-btn" id="themeToggle">☀️ สลับโหมดสว่าง</button>
+      </div>
+
+      <div class="hero-top">
+        <div>
+          <h1>พิชิตอันดับ 1 นักวิชาการสรรพสามิตปฏิบัติการ</h1>
+          <p class="hero-sub">เป้าหมาย 180+ / 200 คะแนน • 14 ธ.ค. 69 – 7 มี.ค. 70 (บันทึกอัตโนมัติ)</p>
+        </div>
+        <div class="countdown-box">
+          <div class="countdown-num" id="countdownDays">--</div>
+          <div class="countdown-lbl">วันถึงสนามรบ</div>
+        </div>
+      </div>
+
+      <div class="power-card">
+        <div class="rank-row">
+          <div class="rank-badge" id="warriorRank">🥊 ยศปัจจุบัน: นักสู้หน้าใหม่</div>
+          <div class="streak-pill" id="streakPill">🔥 เก็บแล้ว 0 ภารกิจ</div>
+        </div>
+        <div class="progress-header">
+          <span>พลังความพร้อม (<strong id="doneCount">0</strong> / <span id="totalCount">89</span>)</span>
+          <span class="progress-pct" id="progressPct">0%</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <div class="phase-mini-stats" id="phaseMiniStats"></div>
+      </div>
+
+      <div class="quote-banner">
+        <span id="quoteText">🔥 "คู่แข่งกำลังพัก แต่เราเก็บตัวบทไปอีก 1 หมวด — ที่ 1 เป็นของคนมีวินัยเท่านั้น!"</span>
+        <button class="quote-refresh" id="btnNextQuote" title="เปลี่ยนคำคมปลุกใจ">🔄</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <div class="container">
+
+      <!-- Focus Battle Timer -->
+      <section class="timer-card">
+        <div class="timer-left">
+          <div>
+            <div style="font-size:11px;font-weight:700;color:var(--text-muted);text-transform:uppercase;">⏱️ โหมดจับเวลาลุยศึก</div>
+            <div class="timer-display" id="timerDisplay">50:00</div>
+          </div>
+          <div class="timer-presets" id="timerPresets">
+            <button class="preset-btn" data-min="25">25 น.</button>
+            <button class="preset-btn active" data-min="50">50 น.</button>
+            <button class="preset-btn" data-min="120">2 ชม.</button>
+            <button class="preset-btn" data-min="180">Mock 3 ชม.</button>
+          </div>
+        </div>
+        <div class="timer-controls">
+          <button class="btn-timer-start" id="btnTimerToggle">▶ เริ่มลุย</button>
+          <button class="btn-timer-reset" id="btnTimerReset">↺</button>
+        </div>
+      </section>
+
+      <!-- Today's Mission -->
+      <section class="today-section" id="todaySection"></section>
+
+      <!-- Filters -->
+      <section class="filter-panel">
+        <div class="search-row">
+          <input type="text" id="searchInput" class="search-input" placeholder="🔍 ค้นหาหัวข้อ, กฎหมาย, หรือวันที่ (เช่น วิ.ปกครอง, Mock, 24 ธ.ค.)" />
+        </div>
+
+        <div class="chip-scroll" id="monthChips">
+          <button class="chip active" data-month="all">ทุกเดือน</button>
+          <button class="chip" data-month="2026-12">ธ.ค. 69</button>
+          <button class="chip" data-month="2027-01">ม.ค. 70</button>
+          <button class="chip" data-month="2027-02">ก.พ. 70</button>
+          <button class="chip" data-month="2027-03">มี.ค. 70</button>
+        </div>
+
+        <div class="chip-scroll" id="catChips">
+          <button class="chip active" data-cat="all">ทุกหมวด</button>
+          <button class="chip" data-cat="milestone">📌 กำหนดการสำคัญ</button>
+          <button class="chip" data-cat="phase1">เฟส 1: ตัวบท</button>
+          <button class="chip" data-cat="phase2">เฟส 2: ตะลุยโจทย์</button>
+          <button class="chip" data-cat="phase3">เฟส 3: Mock</button>
+          <button class="chip" data-cat="phase4">เฟส 4: โค้งสุดท้าย</button>
+        </div>
+
+        <div class="status-row" id="statusTabs">
+          <button class="status-btn active" data-status="all">ทั้งหมด</button>
+          <button class="status-btn" data-status="todo">ยังไม่ทำ</button>
+          <button class="status-btn" data-status="done">พิชิตแล้ว ✓</button>
+        </div>
+      </section>
+
+      <!-- Task List -->
+      <section id="listContainer"></section>
+
+      <!-- Backup / Tools -->
+      <section class="tools-card">
+        <h3 class="tools-title">⚙️ จัดการข้อมูลความคืบหน้า (ย้ายระหว่างมือถือ-คอมฯ)</h3>
+        <div class="tools-grid">
+          <button class="tool-btn" id="btnExport">💾 สำรองไฟล์</button>
+          <button class="tool-btn" id="btnImport">📂 นำเข้าไฟล์</button>
+          <button class="tool-btn danger" id="btnReset">🗑️ ล้างทั้งหมด</button>
+        </div>
+        <input type="file" id="importFile" accept=".json" style="display:none" />
+      </section>
+
+    </div>
+  </main>
+
+  <div class="toast" id="toast"></div>
+
+  <script>
+    const EVENTS = [{"id": "ev_001", "isoDate": "2026-12-14", "thaiDate": "จ. 14 ธ.ค. 69", "dayNum": 14, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: เช็กประกาศเต็ม + บททั่วไป/นิยาม พ.ร.บ.สรรพสามิต 60", "description": "เฟส 1 สัปดาห์ที่ 1: ดาวน์โหลดประกาศรับสมัครฉบับเต็มเช็กหลักสูตรสอบ + อ่านตัวบทเต็ม พ.ร.บ.ภาษีสรรพสามิต พ.ศ. 2560 บททั่วไปและนิยามศัพท์", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_002", "isoDate": "2026-12-15", "thaiDate": "อ. 15 ธ.ค. 69", "dayNum": 15, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: ฐานภาษี (ราคาขายปลีกแนะนำ) & การคำนวณภาษี", "description": "เฟส 1 สัปดาห์ที่ 1: อ่านตัวบทเต็มเรื่องฐานภาษี (ราคาขายปลีกแนะนำ) และการคำนวณภาษี พร้อมจดสรุปด้วยภาษาตัวเอง", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_003", "isoDate": "2026-12-16", "thaiDate": "พ. 16 ธ.ค. 69", "dayNum": 16, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: การจดทะเบียนสรรพสามิต & การยื่นแบบเสียภาษี", "description": "เฟส 1 สัปดาห์ที่ 1: อ่านตัวบทเต็มเรื่องการจดทะเบียนสรรพสามิตและการยื่นแบบเสียภาษี (จดระยะเวลาและเงื่อนไขสำคัญ)", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_004", "isoDate": "2026-12-17", "thaiDate": "พฤ. 17 ธ.ค. 69", "dayNum": 17, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: การงดเว้น/ยกเว้น/ลดหย่อน & การขอคืนภาษี", "description": "เฟส 1 สัปดาห์ที่ 1: อ่านตัวบทเต็มเรื่องการงดเว้น ยกเว้น ลดหย่อน และการขอคืนภาษีสรรพสามิต", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_005", "isoDate": "2026-12-18", "thaiDate": "ศ. 18 ธ.ค. 69", "dayNum": 18, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: พิกัดอัตราภาษี (สินค้าและบริการทุกหมวด)", "description": "เฟส 1 สัปดาห์ที่ 1: อ่านและสรุปพิกัดอัตราภาษีสรรพสามิต (สินค้าและบริการทุกหมวด)", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_006", "isoDate": "2026-12-19", "thaiDate": "ส. 19 ธ.ค. 69", "dayNum": 19, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "09:00 – 16:00 น.", "subject": "อ่านสอบสรรพสามิต: ทวน พ.ร.บ.สรรพสามิตฯ หมวด 1-5 + เขียนสรุปเอง", "description": "เฟส 1 สัปดาห์ที่ 1 (เสาร์): ทบทวน พ.ร.บ.ภาษีสรรพสามิต 2560 หมวด 1-5 ทั้งหมด + เขียนสรุปลงสมุดด้วยภาษาตัวเอง (พักกลางวัน 12:00-13:00 น.)", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_007", "isoDate": "2026-12-20", "thaiDate": "อา. 20 ธ.ค. 69", "dayNum": 20, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "09:00 – 16:00 น.", "subject": "อ่านสอบสรรพสามิต: คลังสินค้าทัณฑ์บน + เขตปลอดอากร + แสตมป์", "description": "เฟส 1 สัปดาห์ที่ 1 (อาทิตย์): อ่านตัวบทเต็มเรื่องคลังสินค้าทัณฑ์บน เขตปลอดอากร และแสตมป์สรรพสามิต (พักกลางวัน 12:00-13:00 น.)", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_008", "isoDate": "2026-12-21", "thaiDate": "จ. 21 ธ.ค. 69", "dayNum": 21, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: อำนาจพนักงานเจ้าหน้าที่ & การตรวจค้น/ยึด/อายัด", "description": "เฟส 1 สัปดาห์ที่ 2: อ่านตัวบทเต็มเรื่องอำนาจหน้าที่พนักงานเจ้าหน้าที่ การตรวจค้น ยึด และอายัด", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_009", "isoDate": "2026-12-22", "thaiDate": "อ. 22 ธ.ค. 69", "dayNum": 22, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: การประเมินภาษี + เบี้ยปรับ + เงินเพิ่ม", "description": "เฟส 1 สัปดาห์ที่ 2: อ่านตัวบทเต็มเรื่องการประเมินภาษี อัตราเบี้ยปรับ และเงินเพิ่ม (จดตัวเลขสำคัญ)", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_010", "isoDate": "2026-12-23", "thaiDate": "พ. 23 ธ.ค. 69", "dayNum": 23, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: การอุทธรณ์ภาษี & คณะกรรมการพิจารณาอุทธรณ์", "description": "เฟส 1 สัปดาห์ที่ 2: อ่านตัวบทเต็มเรื่องขั้นตอนและระยะเวลาการอุทธรณ์ภาษี รวมถึงองค์ประกอบคณะกรรมการพิจารณาอุทธรณ์", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_011", "isoDate": "2026-12-24", "thaiDate": "พฤ. 24 ธ.ค. 69", "dayNum": 24, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "08:30 – 09:00 น.", "subject": "📌 เปิดรับสมัครสอบกรมสรรพสามิต (ออนไลน์)", "description": "สมัครออนไลน์ทาง https://excise.thaijobjob.com ตั้งแต่เวลา 08.30 น. ตำแหน่งนักวิชาการสรรพสามิตปฏิบัติการ", "location": "https://excise.thaijobjob.com", "category": "milestone", "phase": "กำหนดการสำคัญ", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_012", "isoDate": "2026-12-24", "thaiDate": "พฤ. 24 ธ.ค. 69", "dayNum": 24, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: บทกำหนดโทษ (จำคุก/ปรับ) พ.ร.บ.สรรพสามิต 60", "description": "เฟส 1 สัปดาห์ที่ 2: อ่านตัวบทเต็มหมวดบทกำหนดโทษ จำแนกอัตราโทษจำคุกและค่าปรับในแต่ละความผิด", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_013", "isoDate": "2026-12-25", "thaiDate": "ศ. 25 ธ.ค. 69", "dayNum": 25, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: การเปรียบเทียบคดี & เงินสินบนรางวัล", "description": "เฟส 1 สัปดาห์ที่ 2: อ่านตัวบทเต็มเรื่องอำนาจการเปรียบเทียบคดี และหลักเกณฑ์การจ่ายเงินสินบนรางวัล", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_014", "isoDate": "2026-12-26", "thaiDate": "ส. 26 ธ.ค. 69", "dayNum": 26, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "09:00 – 16:00 น.", "subject": "อ่านสอบสรรพสามิต: ทวน พ.ร.บ.สรรพสามิตฯ จบฉบับเต็มรอบที่ 1", "description": "เฟส 1 สัปดาห์ที่ 2 (เสาร์): ทบทวน พ.ร.บ.ภาษีสรรพสามิต พ.ศ. 2560 ครบทั้งฉบับรอบที่ 1 และเชื่อมโยงโครงสร้างหมวดหมู่ (พักกลางวัน 12:00-13:00 น.)", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_015", "isoDate": "2026-12-27", "thaiDate": "อา. 27 ธ.ค. 69", "dayNum": 27, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "09:00 – 16:00 น.", "subject": "อ่านสอบสรรพสามิต: ความรู้กรมสรรพสามิต (โครงสร้าง, วิสัยทัศน์, ESG)", "description": "เฟส 1 สัปดาห์ที่ 2 (อาทิตย์): ศึกษาโครงสร้างหน่วยงาน วิสัยทัศน์ พันธกิจ ค่านิยม และยุทธศาสตร์ ESG ของกรมสรรพสามิต (พักกลางวัน 12:00-13:00 น.)", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_016", "isoDate": "2026-12-28", "thaiDate": "จ. 28 ธ.ค. 69", "dayNum": 28, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: วิ.ปกครอง 39 ขอบเขต & นิยามคำสั่งทางปกครอง", "description": "เฟส 1 สัปดาห์ที่ 3: อ่านตัวบทเต็ม พ.ร.บ.วิธีปฏิบัติราชการทางปกครอง พ.ศ. 2539 เรื่องขอบเขตการใช้บังคับและนิยามคำสั่งทางปกครอง", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_017", "isoDate": "2026-12-29", "thaiDate": "อ. 29 ธ.ค. 69", "dayNum": 29, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: วิ.ปกครอง 39 คณะกรรมการ & เจ้าหน้าที่ผู้มีอำนาจ", "description": "เฟส 1 สัปดาห์ที่ 3: อ่านตัวบทเต็มเรื่องคณะกรรมการวิธีปฏิบัติราชการทางปกครอง และเจ้าหน้าที่ผู้มีอำนาจ/เหตุที่ทำหน้าที่ไม่ได้", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_018", "isoDate": "2026-12-30", "thaiDate": "พ. 30 ธ.ค. 69", "dayNum": 30, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: วิ.ปกครอง 39 รูปแบบ ผล & การเพิกถอนคำสั่ง", "description": "เฟส 1 สัปดาห์ที่ 3: อ่านตัวบทเต็มเรื่องรูปแบบ ผลของคำสั่งทางปกครอง และการเพิกถอนคำสั่งทางปกครอง", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_019", "isoDate": "2026-12-31", "thaiDate": "พฤ. 31 ธ.ค. 69", "dayNum": 31, "monthKey": "2026-12", "monthLabel": "ธ.ค. 69", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: วิ.ปกครอง 39 การอุทธรณ์ (15 วัน) & การบังคับ", "description": "เฟส 1 สัปดาห์ที่ 3: อ่านตัวบทเต็มเรื่องการอุทธรณ์คำสั่งทางปกครอง (15 วัน) การขอพิจารณาใหม่ และการบังคับทางปกครอง", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_020", "isoDate": "2027-01-01", "thaiDate": "ศ. 1 ม.ค. 70", "dayNum": 1, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: ทวน วิ.ปกครอง จบฉบับ + สรุป Mind Map", "description": "เฟส 1 สัปดาห์ที่ 3: ทบทวน พ.ร.บ.วิธีปฏิบัติราชการทางปกครอง จบทั้งฉบับและสรุปเป็น Mind Map", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_021", "isoDate": "2027-01-02", "thaiDate": "ส. 2 ม.ค. 70", "dayNum": 2, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "อ่านสอบสรรพสามิต: ป.วิ.อาญา (หลักจับ ค้น ยึด อายัด โดยไม่มีหมาย)", "description": "เฟส 1 สัปดาห์ที่ 3 (เสาร์): อ่านและสรุปหลักเกณฑ์ ป.วิ.อาญา เฉพาะส่วนการจับ ค้น ยึด อายัด โดยไม่มีหมาย (พักกลางวัน 12:00-13:00 น.)", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_022", "isoDate": "2027-01-03", "thaiDate": "อา. 3 ม.ค. 70", "dayNum": 3, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "อ่านสอบสรรพสามิต: พ.ร.บ.อุ้มหาย 2565 (บันทึกภาพ-เสียง & แจ้งอัยการ)", "description": "เฟส 1 สัปดาห์ที่ 3 (อาทิตย์): อ่านตัวบทเต็ม พ.ร.บ.ป้องกันและปราบปรามการทรมานฯ พ.ศ. 2565 เน้นมาตรา 22-23 การบันทึกภาพ-เสียงและแจ้งอัยการ/ฝ่ายปกครอง", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_023", "isoDate": "2027-01-04", "thaiDate": "จ. 4 ม.ค. 70", "dayNum": 4, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: พ.ร.บ.ข้าราชการพลเรือนฯ (วินัย & โทษทางวินัย)", "description": "เฟส 1 สัปดาห์ที่ 4: อ่านเรื่องวินัยข้าราชการ ความผิดวินัยร้ายแรง/ไม่ร้ายแรง และโทษทางวินัย 5 สถาน", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_024", "isoDate": "2027-01-05", "thaiDate": "อ. 5 ม.ค. 70", "dayNum": 5, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: จรรยาข้าราชการ & จริยธรรมกรมสรรพสามิต", "description": "เฟส 1 สัปดาห์ที่ 4: อ่านมาตรฐานทางจริยธรรม ประมวลจริยธรรมข้าราชการพลเรือน และจรรยาข้าราชการกรมสรรพสามิต", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_025", "isoDate": "2027-01-06", "thaiDate": "พ. 6 ม.ค. 70", "dayNum": 6, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: นโยบายเรือธง (ภาษีคาร์บอน, ความหวาน/เค็ม, EV)", "description": "เฟส 1 สัปดาห์ที่ 4: สรุปนโยบายเรือธงล่าสุดของกรมสรรพสามิต ได้แก่ ภาษีคาร์บอน ภาษีความหวาน/ความเค็ม และมาตรการส่งเสริม EV", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_026", "isoDate": "2027-01-07", "thaiDate": "พฤ. 7 ม.ค. 70", "dayNum": 7, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: นโยบายดิจิทัล (แสตมป์ดิจิทัล, ปราบสินค้าเถื่อนออนไลน์)", "description": "เฟส 1 สัปดาห์ที่ 4: สรุปนโยบายดิจิทัล แสตมป์ดิจิทัล และการปราบปรามสินค้าหนีภาษีออนไลน์", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_027", "isoDate": "2027-01-08", "thaiDate": "ศ. 8 ม.ค. 70", "dayNum": 8, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านสอบสรรพสามิต: เศรษฐกิจไทย นโยบายการคลัง & ข่าวเด่นล่าสุด", "description": "เฟส 1 สัปดาห์ที่ 4: เก็บสรุปสถานการณ์เศรษฐกิจไทย นโยบายการคลัง การเมือง และไอทีภาครัฐล่าสุด", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_028", "isoDate": "2027-01-09", "thaiDate": "ส. 9 ม.ค. 70", "dayNum": 9, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "อ่านสอบสรรพสามิต: ทวนภาพรวมกฎหมายทุกฉบับที่อ่านในเฟส 1", "description": "เฟส 1 สัปดาห์ที่ 4 (เสาร์): ทบทวนภาพรวมกฎหมายทุกฉบับที่อ่านมาทั้งหมดในเฟส 1 (พักกลางวัน 12:00-13:00 น.)", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_029", "isoDate": "2027-01-10", "thaiDate": "อา. 10 ม.ค. 70", "dayNum": 10, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "✅ ปิดเฟส 1: ทำตารางเทียบตัวเลข-ระยะเวลา-ค่าปรับ", "description": "เฟส 1 สัปดาห์ที่ 4 (อาทิตย์): ปิดเฟส 1 ด้วยการจัดทำตารางเปรียบเทียบตัวเลข ระยะเวลา ค่าปรับ โทษ และผู้มีอำนาจของกฎหมายทุกฉบับ", "location": "", "category": "phase1", "phase": "เฟส 1: วางฐานตัวบท", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_030", "isoDate": "2027-01-11", "thaiDate": "จ. 11 ม.ค. 70", "dayNum": 11, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตะลุยโจทย์: สรรพสามิต (บททั่วไป/ฐานภาษี) 50 ข้อ + Error Log", "description": "เฟส 2 สัปดาห์ที่ 5: ทำโจทย์แยกบท พ.ร.บ.สรรพสามิต (บททั่วไป/ฐานภาษี) 50 ข้อ พร้อมจดจุดผิดลง Error Log", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_031", "isoDate": "2027-01-12", "thaiDate": "อ. 12 ม.ค. 70", "dayNum": 12, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตะลุยโจทย์: สรรพสามิต (ยื่นแบบ/ขอคืน) 50 ข้อ + Error Log", "description": "เฟส 2 สัปดาห์ที่ 5: ทำโจทย์แยกบท (การจดทะเบียน/ยื่นแบบ/งดเว้น/ขอคืน) 50 ข้อ + Error Log", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_032", "isoDate": "2027-01-13", "thaiDate": "พ. 13 ม.ค. 70", "dayNum": 13, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตะลุยโจทย์: สรรพสามิต (พิกัดภาษี/แสตมป์) 50 ข้อ + Error Log", "description": "เฟส 2 สัปดาห์ที่ 5: ทำโจทย์แยกบท (พิกัดอัตราภาษี/คลังทัณฑ์บน/แสตมป์) 50 ข้อ + Error Log", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_033", "isoDate": "2027-01-14", "thaiDate": "พฤ. 14 ม.ค. 70", "dayNum": 14, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตะลุยโจทย์: สรรพสามิต (อำนาจเจ้าหน้าที่) 50 ข้อ + Error Log", "description": "เฟส 2 สัปดาห์ที่ 5: ทำโจทย์แยกบท (อำนาจพนักงานเจ้าหน้าที่/ประเมิน/เบี้ยปรับ-เงินเพิ่ม) 50 ข้อ + Error Log", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_034", "isoDate": "2027-01-15", "thaiDate": "ศ. 15 ม.ค. 70", "dayNum": 15, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตะลุยโจทย์: สรรพสามิต (อุทธรณ์/โทษ/เปรียบเทียบ) 50 ข้อ", "description": "เฟส 2 สัปดาห์ที่ 5: ทำโจทย์แยกบท (อุทธรณ์/บทกำหนดโทษ/เปรียบเทียบคดี/สินบนรางวัล) 50 ข้อ + Error Log", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_035", "isoDate": "2027-01-16", "thaiDate": "ส. 16 ม.ค. 70", "dayNum": 16, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "ตะลุยโจทย์: รวมสรรพสามิต 150 ข้อ + แยกอำนาจ รมต./อธิบดี", "description": "เฟส 2 สัปดาห์ที่ 5 (เสาร์): ตะลุยโจทย์รวม พ.ร.บ.สรรพสามิต 150 ข้อ + ท่องตารางแยกอำนาจ รัฐมนตรี/อธิบดี/พนักงานเจ้าหน้าที่", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_036", "isoDate": "2027-01-17", "thaiDate": "อา. 17 ม.ค. 70", "dayNum": 17, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "ทบทวน: วิเคราะห์ Error Log + ท่องตารางตัวเลขทั้งหมด", "description": "เฟส 2 สัปดาห์ที่ 5 (อาทิตย์): วิเคราะห์ข้อผิดพลาดใน Error Log และท่องตารางตัวเลข-ระยะเวลาทั้งหมด", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_037", "isoDate": "2027-01-18", "thaiDate": "จ. 18 ม.ค. 70", "dayNum": 18, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "09:00 – 09:30 น.", "subject": "📌 วันสุดท้ายปิดรับสมัครสอบกรมสรรพสามิต", "description": "วันสุดท้ายของการสมัครสอบออนไลน์ กรมสรรพสามิต (ปิดระบบ 24.00 น.) ทาง https://excise.thaijobjob.com", "location": "https://excise.thaijobjob.com", "category": "milestone", "phase": "กำหนดการสำคัญ", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_038", "isoDate": "2027-01-18", "thaiDate": "จ. 18 ม.ค. 70", "dayNum": 18, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตะลุยโจทย์: วิ.ปกครอง (ชุดที่ 1) 50 ข้อ + Error Log", "description": "เฟส 2 สัปดาห์ที่ 6: ทำโจทย์ พ.ร.บ.วิ.ปกครอง 2539 ชุดที่ 1 จำนวน 50 ข้อ + จด Error Log", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_039", "isoDate": "2027-01-19", "thaiDate": "อ. 19 ม.ค. 70", "dayNum": 19, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "09:00 – 09:30 น.", "subject": "📌 วันสุดท้ายชำระค่าธรรมเนียมสอบกรมสรรพสามิต (430 บาท)", "description": "วันสุดท้ายของการชำระค่าธรรมเนียมสอบกรมสรรพสามิต 430 บาท", "location": "https://excise.thaijobjob.com", "category": "milestone", "phase": "กำหนดการสำคัญ", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_040", "isoDate": "2027-01-19", "thaiDate": "อ. 19 ม.ค. 70", "dayNum": 19, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตะลุยโจทย์: วิ.ปกครอง (ชุดที่ 2) 50 ข้อ + Error Log", "description": "เฟส 2 สัปดาห์ที่ 6: ทำโจทย์ พ.ร.บ.วิ.ปกครอง 2539 ชุดที่ 2 จำนวน 50 ข้อ + จด Error Log", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_041", "isoDate": "2027-01-20", "thaiDate": "พ. 20 ม.ค. 70", "dayNum": 20, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตะลุยโจทย์: ป.วิ.อาญา (จับ/ค้น/ยึด) 50 ข้อ + Error Log", "description": "เฟส 2 สัปดาห์ที่ 6: ทำโจทย์ ป.วิ.อาญา เรื่องจับ ค้น ยึด อายัด 50 ข้อ + จด Error Log", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_042", "isoDate": "2027-01-21", "thaiDate": "พฤ. 21 ม.ค. 70", "dayNum": 21, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตะลุยโจทย์: พ.ร.บ.อุ้มหาย 2565 (50 ข้อ) + Error Log", "description": "เฟส 2 สัปดาห์ที่ 6: ทำโจทย์ พ.ร.บ.ป้องกันและปราบปรามการทรมานฯ พ.ศ. 2565 จำนวน 50 ข้อ + Error Log", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_043", "isoDate": "2027-01-22", "thaiDate": "ศ. 22 ม.ค. 70", "dayNum": 22, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตะลุยโจทย์: วินัย & จรรยาข้าราชการ 50 ข้อ + Error Log", "description": "เฟส 2 สัปดาห์ที่ 6: ทำโจทย์วินัยข้าราชการและจรรยาข้าราชการ 50 ข้อ + Error Log", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_044", "isoDate": "2027-01-23", "thaiDate": "ส. 23 ม.ค. 70", "dayNum": 23, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "ตะลุยโจทย์: รวมกฎหมายปกครอง-ปราบปราม 150 ข้อ", "description": "เฟส 2 สัปดาห์ที่ 6 (เสาร์): ตะลุยโจทย์รวมกฎหมายปกครองและปราบปราม 150 ข้อ", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_045", "isoDate": "2027-01-24", "thaiDate": "อา. 24 ม.ค. 70", "dayNum": 24, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "ทบทวน: Error Log สัปดาห์ 5-6 + ท่องตารางโทษ/วัน", "description": "เฟส 2 สัปดาห์ที่ 6 (อาทิตย์): ทบทวนสมุด Error Log สัปดาห์ที่ 5-6 ทั้งหมด + ท่องตารางโทษและระยะเวลา", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_046", "isoDate": "2027-01-25", "thaiDate": "จ. 25 ม.ค. 70", "dayNum": 25, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตะลุยโจทย์: โครงสร้างกรมฯ & ยุทธศาสตร์ ESG 50 ข้อ", "description": "เฟส 2 สัปดาห์ที่ 7: ทำโจทย์ความรู้กรมสรรพสามิต โครงสร้าง วิสัยทัศน์ และยุทธศาสตร์ ESG 50 ข้อ", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_047", "isoDate": "2027-01-26", "thaiDate": "อ. 26 ม.ค. 70", "dayNum": 26, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตะลุยโจทย์: ภาษีคาร์บอน/EV/ความหวาน 50 ข้อ", "description": "เฟส 2 สัปดาห์ที่ 7: ทำโจทย์นโยบายภาษีเพื่อสิ่งแวดล้อมและสังคม (คาร์บอน/EV/ความหวาน/เค็ม) 50 ข้อ", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_048", "isoDate": "2027-01-27", "thaiDate": "พ. 27 ม.ค. 70", "dayNum": 27, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตะลุยโจทย์: เศรษฐกิจ & การคลังปี 69-70 (50 ข้อ)", "description": "เฟส 2 สัปดาห์ที่ 7: ทำโจทย์ความรู้รอบตัวด้านเศรษฐกิจและนโยบายการคลังปี 2569-2570 จำนวน 50 ข้อ", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_049", "isoDate": "2027-01-28", "thaiDate": "พฤ. 28 ม.ค. 70", "dayNum": 28, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตะลุยโจทย์: กฎหมายดิจิทัล & ไอทีภาครัฐ 50 ข้อ", "description": "เฟส 2 สัปดาห์ที่ 7: ทำโจทย์เทคโนโลยีสารสนเทศ กฎหมายดิจิทัล และ AI ภาครัฐ 50 ข้อ", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_050", "isoDate": "2027-01-29", "thaiDate": "ศ. 29 ม.ค. 70", "dayNum": 29, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "อัปเดตข่าวกรมฯ ล่าสุด + โจทย์รวม 50 ข้อ", "description": "เฟส 2 สัปดาห์ที่ 7: อัปเดตข่าวสารและผลงานเด่นกรมสรรพสามิตช่วง ม.ค. 70 + ทำโจทย์รวม 50 ข้อ", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_051", "isoDate": "2027-01-30", "thaiDate": "ส. 30 ม.ค. 70", "dayNum": 30, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "ตะลุยโจทย์: ผสมทุกวิชา 150 ข้อ (เน้นความแม่น)", "description": "เฟส 2 สัปดาห์ที่ 7 (เสาร์): ตะลุยโจทย์ผสมทุกวิชา 150 ข้อ เน้นความแม่นยำและจับจุดหลอก", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_052", "isoDate": "2027-01-31", "thaiDate": "อา. 31 ม.ค. 70", "dayNum": 31, "monthKey": "2027-01", "monthLabel": "ม.ค. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "ทบทวน: อัปเดต Error Log + คัดหัวข้อที่ต่ำกว่า 80%", "description": "เฟส 2 สัปดาห์ที่ 7 (อาทิตย์): อัปเดต Error Log และลิสต์หัวข้อที่ยังทำคะแนนได้ต่ำกว่า 80% เพื่อซ่อมในสัปดาห์ที่ 8", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_053", "isoDate": "2027-02-01", "thaiDate": "จ. 1 ก.พ. 70", "dayNum": 1, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ซ่อมจุดอ่อน: พ.ร.บ.สรรพสามิต (อ่านตัวบทเต็มซ้ำ)", "description": "เฟส 2 สัปดาห์ที่ 8: อ่านตัวบทเต็ม พ.ร.บ.สรรพสามิต เฉพาะมาตราที่เป็นจุดอ่อนซ้ำอย่างละเอียด", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_054", "isoDate": "2027-02-02", "thaiDate": "อ. 2 ก.พ. 70", "dayNum": 2, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ซ่อมจุดอ่อน: วิ.ปกครอง & ป.วิ.อาญา", "description": "เฟส 2 สัปดาห์ที่ 8: ซ่อมจุดอ่อนกฎหมายปกครองและ ป.วิ.อาญา จากรายการที่คัดไว้", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_055", "isoDate": "2027-02-03", "thaiDate": "พ. 3 ก.พ. 70", "dayNum": 3, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ซ่อมจุดอ่อน: พ.ร.บ.อุ้มหายฯ & วินัยข้าราชการ", "description": "เฟส 2 สัปดาห์ที่ 8: ซ่อมจุดอ่อน พ.ร.บ.อุ้มหายฯ และกฎหมายวินัย/จรรยาข้าราชการ", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_056", "isoDate": "2027-02-04", "thaiDate": "พฤ. 4 ก.พ. 70", "dayNum": 4, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ท่องจำ 100%: ตารางเทียบตัวเลข (วัน/เดือน/ปี/ค่าปรับ)", "description": "เฟส 2 สัปดาห์ที่ 8: ท่องจำตารางตัวเลข ระยะเวลา ค่าปรับ และอัตราโทษให้แม่นยำ 100%", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_057", "isoDate": "2027-02-05", "thaiDate": "ศ. 5 ก.พ. 70", "dayNum": 5, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ท่องจำ 100%: ตารางแยกอำนาจ (รมต. / อธิบดี / เจ้าหน้าที่)", "description": "เฟส 2 สัปดาห์ที่ 8: ท่องจำตารางแยกอำนาจหน้าที่ระหว่างรัฐมนตรี อธิบดี และพนักงานเจ้าหน้าที่", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_058", "isoDate": "2027-02-06", "thaiDate": "ส. 6 ก.พ. 70", "dayNum": 6, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "ตะลุยโจทย์รวม 200 ข้อ (สะสมครบ 1,500+ ข้อ)", "description": "เฟส 2 สัปดาห์ที่ 8 (เสาร์): ตะลุยโจทย์รวมทุกวิชา 200 ข้อ ปิดยอดฝึกโจทย์สะสม 1,500+ ข้อ", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_059", "isoDate": "2027-02-07", "thaiDate": "อา. 7 ก.พ. 70", "dayNum": 7, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "✅ ปิดเฟส 2: สรุปชีทกันลืมฉบับพกพา (ไม่เกิน 10 หน้า)", "description": "เฟส 2 สัปดาห์ที่ 8 (อาทิตย์): กลั่นเนื้อหาทั้งหมดเป็นชีทกันลืมฉบับพกพาไม่เกิน 10 หน้า สำหรับใช้อ่านโค้งสุดท้าย", "location": "", "category": "phase2", "phase": "เฟส 2: เจาะจุดหลอก & โจทย์", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_060", "isoDate": "2027-02-08", "thaiDate": "จ. 8 ก.พ. 70", "dayNum": 8, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 23:30 น.", "subject": "⏱️ Mock Exam ชุดที่ 1 (100 ข้อ / 3 ชม.)", "description": "เฟส 3 สัปดาห์ที่ 9: สอบจำลองเสมือนจริงชุดที่ 1 จับเวลา 3 ชั่วโมงเต็ม (20:30-23:30 น.)", "location": "", "category": "phase3", "phase": "เฟส 3: Mock Exam", "isMock": true, "isExam": false, "isWeekend": false}, {"id": "ev_061", "isoDate": "2027-02-09", "thaiDate": "อ. 9 ก.พ. 70", "dayNum": 9, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตรวจละเอียด Mock 1 + จดทุกจุดผิดลง Error Log", "description": "เฟส 3 สัปดาห์ที่ 9: ตรวจคำตอบ Mock ชุดที่ 1 อย่างละเอียดทุกข้อและวิเคราะห์สาเหตุที่ผิดลง Error Log", "location": "", "category": "phase3", "phase": "เฟส 3: Mock Exam", "isMock": true, "isExam": false, "isWeekend": false}, {"id": "ev_062", "isoDate": "2027-02-10", "thaiDate": "พ. 10 ก.พ. 70", "dayNum": 10, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "อ่านตัวบทซ่อมเฉพาะจุดที่หลุดจาก Mock 1", "description": "เฟส 3 สัปดาห์ที่ 9: เปิดตัวบทกฎหมายซ่อมเฉพาะมาตราที่ตอบผิดหรือเดาถูกใน Mock ชุดที่ 1", "location": "", "category": "phase3", "phase": "เฟส 3: Mock Exam", "isMock": true, "isExam": false, "isWeekend": false}, {"id": "ev_063", "isoDate": "2027-02-11", "thaiDate": "พฤ. 11 ก.พ. 70", "dayNum": 11, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 23:30 น.", "subject": "⏱️ Mock Exam ชุดที่ 2 (100 ข้อ / 3 ชม.)", "description": "เฟส 3 สัปดาห์ที่ 9: สอบจำลองเสมือนจริงชุดที่ 2 จับเวลา 3 ชั่วโมงเต็ม (20:30-23:30 น.)", "location": "", "category": "phase3", "phase": "เฟส 3: Mock Exam", "isMock": true, "isExam": false, "isWeekend": false}, {"id": "ev_064", "isoDate": "2027-02-12", "thaiDate": "ศ. 12 ก.พ. 70", "dayNum": 12, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตรวจละเอียด Mock 2 + อัปเดต Error Log", "description": "เฟส 3 สัปดาห์ที่ 9: ตรวจคำตอบ Mock ชุดที่ 2 อย่างละเอียดและอัปเดตสมุด Error Log", "location": "", "category": "phase3", "phase": "เฟส 3: Mock Exam", "isMock": true, "isExam": false, "isWeekend": false}, {"id": "ev_065", "isoDate": "2027-02-13", "thaiDate": "ส. 13 ก.พ. 70", "dayNum": 13, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "⏱️ Mock Exam ชุดที่ 3 (ตั้งเป้าแตะ 85%+)", "description": "เฟส 3 สัปดาห์ที่ 9 (เสาร์): สอบจำลองเสมือนจริงชุดที่ 3 (09:00-12:00 น.) ช่วงบ่ายตรวจข้อสอบและทวนจุดหลอก", "location": "", "category": "phase3", "phase": "เฟส 3: Mock Exam", "isMock": true, "isExam": false, "isWeekend": true}, {"id": "ev_066", "isoDate": "2027-02-14", "thaiDate": "อา. 14 ก.พ. 70", "dayNum": 14, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "วิเคราะห์คะแนนรายวิชา Mock 1-3 + ทวนจุดหลอก", "description": "เฟส 3 สัปดาห์ที่ 9 (อาทิตย์): เปรียบเทียบสถิติคะแนนรายวิชาจาก Mock 1-3 เพื่อวางแผนเก็บแต้มเพิ่มในสัปดาห์ที่ 10", "location": "", "category": "phase3", "phase": "เฟส 3: Mock Exam", "isMock": true, "isExam": false, "isWeekend": true}, {"id": "ev_067", "isoDate": "2027-02-15", "thaiDate": "จ. 15 ก.พ. 70", "dayNum": 15, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 23:30 น.", "subject": "⏱️ Mock Exam ชุดที่ 4 (100 ข้อ / 3 ชม.)", "description": "เฟส 3 สัปดาห์ที่ 10: สอบจำลองเสมือนจริงชุดที่ 4 จับเวลา 3 ชั่วโมงเต็ม (20:30-23:30 น.)", "location": "", "category": "phase3", "phase": "เฟส 3: Mock Exam", "isMock": true, "isExam": false, "isWeekend": false}, {"id": "ev_068", "isoDate": "2027-02-16", "thaiDate": "อ. 16 ก.พ. 70", "dayNum": 16, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตรวจละเอียด Mock 4 + ซ่อมจุดผิดทันที", "description": "เฟส 3 สัปดาห์ที่ 10: ตรวจละเอียด Mock ชุดที่ 4 และอ่านซ่อมจุดผิดทันที", "location": "", "category": "phase3", "phase": "เฟส 3: Mock Exam", "isMock": true, "isExam": false, "isWeekend": false}, {"id": "ev_069", "isoDate": "2027-02-17", "thaiDate": "พ. 17 ก.พ. 70", "dayNum": 17, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "อัปเดตข่าวเศรษฐกิจ & นโยบายกรมฯ รอบ ก.พ. 70", "description": "เฟส 3 สัปดาห์ที่ 10: เก็บข่าวเศรษฐกิจ การคลัง และนโยบายกรมสรรพสามิตล่าสุดประจำเดือน ก.พ. 2570", "location": "", "category": "phase3", "phase": "เฟส 3: Mock Exam", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_070", "isoDate": "2027-02-18", "thaiDate": "พฤ. 18 ก.พ. 70", "dayNum": 18, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "09:00 – 09:30 น.", "subject": "📌 ประกาศรายชื่อผู้สมัครและวัน-สถานที่สอบ กรมสรรพสามิต", "description": "ตรวจสอบรายชื่อผู้สมัครสอบ วัน เวลา และสถานที่สอบแข่งขัน กรมสรรพสามิต ทาง https://excise.thaijobjob.com", "location": "https://excise.thaijobjob.com", "category": "milestone", "phase": "กำหนดการสำคัญ", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_071", "isoDate": "2027-02-18", "thaiDate": "พฤ. 18 ก.พ. 70", "dayNum": 18, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 23:30 น.", "subject": "⏱️ Mock Exam ชุดที่ 5 (100 ข้อ / 3 ชม.)", "description": "เฟส 3 สัปดาห์ที่ 10: สอบจำลองเสมือนจริงชุดที่ 5 จับเวลา 3 ชั่วโมงเต็ม (20:30-23:30 น.)", "location": "", "category": "phase3", "phase": "เฟส 3: Mock Exam", "isMock": true, "isExam": false, "isWeekend": false}, {"id": "ev_072", "isoDate": "2027-02-19", "thaiDate": "ศ. 19 ก.พ. 70", "dayNum": 19, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "ตรวจละเอียด Mock 5 + ทวนตารางตัวเลข/อำนาจ", "description": "เฟส 3 สัปดาห์ที่ 10: ตรวจละเอียด Mock ชุดที่ 5 และทบทวนตารางตัวเลข/อำนาจหน้าที่", "location": "", "category": "phase3", "phase": "เฟส 3: Mock Exam", "isMock": true, "isExam": false, "isWeekend": false}, {"id": "ev_073", "isoDate": "2027-02-20", "thaiDate": "ส. 20 ก.พ. 70", "dayNum": 20, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "⏱️ Mock Exam ชุดที่ 6 (ตั้งเป้าแตะ 90%+)", "description": "เฟส 3 สัปดาห์ที่ 10 (เสาร์): สอบจำลองเสมือนจริงชุดที่ 6 ตั้งเป้าคะแนนแตะ 90%+ (180/200)", "location": "", "category": "phase3", "phase": "เฟส 3: Mock Exam", "isMock": true, "isExam": false, "isWeekend": true}, {"id": "ev_074", "isoDate": "2027-02-21", "thaiDate": "อา. 21 ก.พ. 70", "dayNum": 21, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "✅ ปิดเฟส 3: ตรวจ Mock 6 + วางแผนเดินทางไปสนามสอบ", "description": "เฟส 3 สัปดาห์ที่ 10 (อาทิตย์): ตรวจ Mock 6 อัปเดต Error Log และวางแผนการเดินทาง/ที่พักสำหรับวันสอบจริง", "location": "", "category": "phase3", "phase": "เฟส 3: Mock Exam", "isMock": true, "isExam": false, "isWeekend": true}, {"id": "ev_075", "isoDate": "2027-02-22", "thaiDate": "จ. 22 ก.พ. 70", "dayNum": 22, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "โค้งสุดท้าย: ทวน Error Log รอบ 1 (พ.ร.บ.สรรพสามิตฯ)", "description": "เฟส 4 สัปดาห์ที่ 11: ทบทวนสมุด Error Log เฉพาะส่วน พ.ร.บ.ภาษีสรรพสามิต 2560 รอบที่ 1", "location": "", "category": "phase4", "phase": "เฟส 4: โค้งสุดท้าย", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_076", "isoDate": "2027-02-23", "thaiDate": "อ. 23 ก.พ. 70", "dayNum": 23, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "09:00 – 09:30 น.", "subject": "📌 พิมพ์ใบสมัครที่มีเลขประจำตัวสอบ กรมสรรพสามิต", "description": "พิมพ์ใบสมัครที่มีเลขประจำตัวสอบ กรมสรรพสามิต เพื่อใช้ในวันสอบจริง ทาง https://excise.thaijobjob.com", "location": "https://excise.thaijobjob.com", "category": "milestone", "phase": "กำหนดการสำคัญ", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_077", "isoDate": "2027-02-23", "thaiDate": "อ. 23 ก.พ. 70", "dayNum": 23, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "โค้งสุดท้าย: ทวน Error Log กฎหมายอื่นทั้งหมด", "description": "เฟส 4 สัปดาห์ที่ 11: ทบทวนสมุด Error Log ส่วน วิ.ปกครอง, ป.วิ.อาญา, พ.ร.บ.อุ้มหายฯ และวินัยข้าราชการ", "location": "", "category": "phase4", "phase": "เฟส 4: โค้งสุดท้าย", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_078", "isoDate": "2027-02-24", "thaiDate": "พ. 24 ก.พ. 70", "dayNum": 24, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "โค้งสุดท้าย: ทวนตารางตัวเลข/โทษ/อำนาจหน้าที่ รอบใหญ่", "description": "เฟส 4 สัปดาห์ที่ 11: ทบทวนตารางตัวเลข ระยะเวลา ค่าปรับ และอำนาจหน้าที่ทั้งหมด", "location": "", "category": "phase4", "phase": "เฟส 4: โค้งสุดท้าย", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_079", "isoDate": "2027-02-25", "thaiDate": "พฤ. 25 ก.พ. 70", "dayNum": 25, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "โค้งสุดท้าย: เก็งประเด็นร้อนกรมฯ + ข่าวเศรษฐกิจ/ไอทีล่าสุด", "description": "เฟส 4 สัปดาห์ที่ 11: เก็งประเด็นร้อน นโยบายเรือธงกรมสรรพสามิต และข่าวเศรษฐกิจ/ไอทีล่าสุด", "location": "", "category": "phase4", "phase": "เฟส 4: โค้งสุดท้าย", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_080", "isoDate": "2027-02-26", "thaiDate": "ศ. 26 ก.พ. 70", "dayNum": 26, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "20:30 – 23:30 น.", "subject": "⏱️ Mock Exam ชุดที่ 7 (อุ่นเครื่องความมั่นใจ)", "description": "เฟส 4 สัปดาห์ที่ 11: ทำข้อสอบจำลองชุดที่ 7 อุ่นเครื่องและซ้อมจังหวะการคุมเวลา (20:30-23:30 น.)", "location": "", "category": "phase4", "phase": "เฟส 4: โค้งสุดท้าย", "isMock": true, "isExam": false, "isWeekend": false}, {"id": "ev_081", "isoDate": "2027-02-27", "thaiDate": "ส. 27 ก.พ. 70", "dayNum": 27, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "โค้งสุดท้าย: ทวนชีทกันลืม 10 หน้า + ซ้อมแนวคิดภาค ค.", "description": "เฟส 4 สัปดาห์ที่ 11 (เสาร์): อ่านชีทกันลืม 10 หน้าให้ขึ้นใจ และร่างประเด็นเชื่อมโยงประสบการณ์ทำงานไว้เตรียมภาค ค.", "location": "", "category": "phase4", "phase": "เฟส 4: โค้งสุดท้าย", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_082", "isoDate": "2027-02-28", "thaiDate": "อา. 28 ก.พ. 70", "dayNum": 28, "monthKey": "2027-02", "monthLabel": "ก.พ. 70", "timeLabel": "09:00 – 16:00 น.", "subject": "โค้งสุดท้าย: พักสมองครึ่งวัน + ทวน Error Log รอบ 2", "description": "เฟส 4 สัปดาห์ที่ 11 (อาทิตย์): พักสมองช่วงเช้าเพื่อลดความล้า ช่วงบ่ายทวน Error Log รอบที่ 2", "location": "", "category": "phase4", "phase": "เฟส 4: โค้งสุดท้าย", "isMock": false, "isExam": false, "isWeekend": true}, {"id": "ev_083", "isoDate": "2027-03-01", "thaiDate": "จ. 1 มี.ค. 70", "dayNum": 1, "monthKey": "2027-03", "monthLabel": "มี.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "โค้งสุดท้าย: ทวนตารางตัวเลข & คำเชื่อมหลอก (และ/หรือ/เว้นแต่)", "description": "เฟส 4 สัปดาห์ที่ 12: เน้นย้ำคำเชื่อมหลอกในตัวบทกฎหมาย (และ/หรือ/เว้นแต่) และตัวเลขสำคัญ", "location": "", "category": "phase4", "phase": "เฟส 4: โค้งสุดท้าย", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_084", "isoDate": "2027-03-02", "thaiDate": "อ. 2 มี.ค. 70", "dayNum": 2, "monthKey": "2027-03", "monthLabel": "มี.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "โค้งสุดท้าย: ทวน Error Log รอบสุดท้าย (เฉพาะข้อที่ยังลังเล)", "description": "เฟส 4 สัปดาห์ที่ 12: เก็บตกเฉพาะข้อที่ยังลังเลใน Error Log ห้ามหาตำราใหม่มาอ่านเพิ่ม", "location": "", "category": "phase4", "phase": "เฟส 4: โค้งสุดท้าย", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_085", "isoDate": "2027-03-03", "thaiDate": "พ. 3 มี.ค. 70", "dayNum": 3, "monthKey": "2027-03", "monthLabel": "มี.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "โค้งสุดท้าย: ทวนนโยบาย ESG/ภาษีคาร์บอน + ข่าวเด่นต้นปี 70", "description": "เฟส 4 สัปดาห์ที่ 12: ทบทวนนโยบาย ESG ภาษีคาร์บอน EV และข่าวเด่นต้นปี 2570", "location": "", "category": "phase4", "phase": "เฟส 4: โค้งสุดท้าย", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_086", "isoDate": "2027-03-04", "thaiDate": "พฤ. 4 มี.ค. 70", "dayNum": 4, "monthKey": "2027-03", "monthLabel": "มี.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "โค้งสุดท้าย: สแกนชีทกันลืม 10 หน้า + เตรียมเอกสาร/อุปกรณ์สอบ", "description": "เฟส 4 สัปดาห์ที่ 12: กวาดสายตาชีทกันลืม 10 หน้า เช็กบัตรประชาชน ใบสมัคร และอุปกรณ์เครื่องเขียน", "location": "", "category": "phase4", "phase": "เฟส 4: โค้งสุดท้าย", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_087", "isoDate": "2027-03-05", "thaiDate": "ศ. 5 มี.ค. 70", "dayNum": 5, "monthKey": "2027-03", "monthLabel": "มี.ค. 70", "timeLabel": "20:30 – 22:30 น.", "subject": "พักผ่อนเต็มที่ 8 ชม. (งดรับเนื้อหาใหม่)", "description": "เฟส 4 สัปดาห์ที่ 12: งดรับเนื้อหาใหม่ ผ่อนคลายความเครียด เข้านอนเร็วเพื่อให้สมองสดชื่นที่สุดในวันสอบ", "location": "", "category": "phase4", "phase": "เฟส 4: โค้งสุดท้าย", "isMock": false, "isExam": false, "isWeekend": false}, {"id": "ev_088", "isoDate": "2027-03-06", "thaiDate": "ส. 6 มี.ค. 70", "dayNum": 6, "monthKey": "2027-03", "monthLabel": "มี.ค. 70", "timeLabel": "ตลอดวัน", "subject": "🏆 ช่วงคาดการณ์วันสอบจริง กรมสรรพสามิต (ปรับตามประกาศ 18 ก.พ.)", "description": "ช่วงคาดการณ์วันสอบแข่งขัน ตำแหน่งนักวิชาการสรรพสามิตปฏิบัติการ (ปรับวันจริงตามประกาศวันที่ 18 ก.พ. 2570)", "location": "", "category": "phase4", "phase": "เฟส 4: โค้งสุดท้าย", "isMock": false, "isExam": true, "isWeekend": true}, {"id": "ev_089", "isoDate": "2027-03-07", "thaiDate": "อา. 7 มี.ค. 70", "dayNum": 7, "monthKey": "2027-03", "monthLabel": "มี.ค. 70", "timeLabel": "ตลอดวัน", "subject": "🏆 ช่วงคาดการณ์วันสอบจริง กรมสรรพสามิต (ปรับตามประกาศ 18 ก.พ.)", "description": "ช่วงคาดการณ์วันสอบแข่งขัน ตำแหน่งนักวิชาการสรรพสามิตปฏิบัติการ (ปรับวันจริงตามประกาศวันที่ 18 ก.พ. 2570)", "location": "", "category": "phase4", "phase": "เฟส 4: โค้งสุดท้าย", "isMock": false, "isExam": true, "isWeekend": true}];
+    const STORAGE_KEY_DONE = "excise_plan_done_v1";
+    const STORAGE_KEY_NOTES = "excise_plan_notes_v1";
+    const STORAGE_KEY_THEME = "excise_plan_theme_v2";
+
+    const QUOTES = [
+      '🔥 "คู่แข่งกำลังพัก แต่เราเก็บตัวบทไปอีก 1 หมวด — ที่ 1 เป็นของคนมีวินัยเท่านั้น!"',
+      '⚡ "เหนื่อยวันนี้แค่ 12 สัปดาห์ สบายใจและภูมิใจไปตลอดชีวิตราชการ!"',
+      '🏆 "ไม่กลัวข้อสอบยาก กลัวอย่างเดียวคือยังไม่ได้อ่าน — เปิดตัวบทแล้วลุยเลย!"',
+      '🎯 "ทุกคืน 20:30 น. คือเวลาสร้างระยะห่างจากคู่แข่งทั่วประเทศ"',
+      '💪 "ผิดใน Error Log วันนี้ ดีกว่าไปพลาดในห้องสอบจริง 1 คะแนนก็มีความหมาย!"',
+      '👑 "เป้าหมายมีไว้พุ่งชน 180+ ไม่ใช่เรื่องเพ้อฝัน ถ้าเราทำครบทุกช่องในตารางนี้!"'
+    ];
+
+    let doneMap = JSON.parse(localStorage.getItem(STORAGE_KEY_DONE) || "{}");
+    let notesMap = JSON.parse(localStorage.getItem(STORAGE_KEY_NOTES) || "{}");
+    let quoteIdx = Math.floor(Math.random() * QUOTES.length);
+
+    let state = {
+      month: "all",
+      cat: "all",
+      status: "all",
+      query: ""
+    };
+
+    // Theme handling (Default: Dark)
+    const savedTheme = localStorage.getItem(STORAGE_KEY_THEME) || "dark";
+    applyTheme(savedTheme);
+
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      localStorage.setItem(STORAGE_KEY_THEME, theme);
+      const btn = document.getElementById("themeToggle");
+      if (btn) btn.textContent = theme === "dark" ? "☀️ สลับโหมดสว่าง" : "🌙 โหมดมืดสายสู้";
+    }
+
+    document.getElementById("themeToggle").addEventListener("click", () => {
+      const cur = document.documentElement.getAttribute("data-theme");
+      applyTheme(cur === "dark" ? "light" : "dark");
+    });
+
+    function renderQuote() {
+      document.getElementById("quoteText").textContent = QUOTES[quoteIdx];
+    }
+    document.getElementById("btnNextQuote").addEventListener("click", () => {
+      quoteIdx = (quoteIdx + 1) % QUOTES.length;
+      renderQuote();
+    });
+    renderQuote();
+
+    // Battle Focus Timer
+    let timerTotalSec = 50 * 60;
+    let timerRemainSec = timerTotalSec;
+    let timerInterval = null;
+
+    function formatTimer(sec) {
+      const h = Math.floor(sec / 3600);
+      const m = Math.floor((sec % 3600) / 60);
+      const s = sec % 60;
+      if (h > 0) {
+        return `${h}:${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+      }
+      return `${String(m).padStart(2, "0")}:${String(s).padStart(2, "0")}`;
+    }
+
+    function updateTimerUI() {
+      document.getElementById("timerDisplay").textContent = formatTimer(timerRemainSec);
+    }
+
+    document.getElementById("timerPresets").addEventListener("click", (e) => {
+      const btn = e.target.closest(".preset-btn");
+      if (!btn) return;
+      stopTimer();
+      document.querySelectorAll(".preset-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      timerTotalSec = parseInt(btn.dataset.min, 10) * 60;
+      timerRemainSec = timerTotalSec;
+      updateTimerUI();
+    });
+
+    function stopTimer() {
+      if (timerInterval) {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+      document.getElementById("btnTimerToggle").textContent = "▶ เริ่มลุย";
+    }
+
+    document.getElementById("btnTimerToggle").addEventListener("click", () => {
+      if (timerInterval) {
+        stopTimer();
+        showToast("พักจับเวลาชั่วคราว");
+      } else {
+        if (timerRemainSec <= 0) timerRemainSec = timerTotalSec;
+        document.getElementById("btnTimerToggle").textContent = "⏸ พักไว้";
+        showToast("🔥 เข้าสู่โหมดโฟกัส! ลุยให้เต็มที่");
+        timerInterval = setInterval(() => {
+          timerRemainSec--;
+          updateTimerUI();
+          if (timerRemainSec <= 0) {
+            stopTimer();
+            showToast("🎉 ครบเวลาลุยศึกแล้ว! พักสายตาสัก 5–10 นาทีนะครับ");
+          }
+        }, 1000);
+      }
+    });
+
+    document.getElementById("btnTimerReset").addEventListener("click", () => {
+      stopTimer();
+      timerRemainSec = timerTotalSec;
+      updateTimerUI();
+    });
+
+    function saveState() {
+      localStorage.setItem(STORAGE_KEY_DONE, JSON.stringify(doneMap));
+      localStorage.setItem(STORAGE_KEY_NOTES, JSON.stringify(notesMap));
+    }
+
+    function getLocalTodayISO() {
+      const now = new Date();
+      const y = now.getFullYear();
+      const m = String(now.getMonth() + 1).padStart(2, "0");
+      const d = String(now.getDate()).padStart(2, "0");
+      return `${y}-${m}-${d}`;
+    }
+
+    function updateCountdown() {
+      const target = new Date("2027-03-06T00:00:00");
+      const now = new Date();
+      const todayStart = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+      const diff = Math.ceil((target - todayStart) / (1000 * 60 * 60 * 24));
+      const el = document.getElementById("countdownDays");
+      el.textContent = diff > 0 ? diff : (diff === 0 ? "วันนี้!" : "ลุยแล้ว");
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const t = document.getElementById("toast");
+      t.textContent = msg;
+      t.classList.add("show");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => t.classList.remove("show"), 2500);
+    }
+
+    function getWarriorRank(pct) {
+      if (pct >= 100) return "🏆 ยศ: แชมป์อันดับ 1 ประเทศ (READY!)";
+      if (pct >= 85) return "👑 ยศ: ว่าที่อันดับ 1 (โค้งสุดท้าย)";
+      if (pct >= 60) return "🦅 ยศ: ตัวเต็งระดับท็อป";
+      if (pct >= 30) return "⚡ ยศ: จอมยุทธ์ตะลุยโจทย์";
+      if (pct >= 10) return "🔥 ยศ: นักรบตัวบทเต็ม";
+      return "🥊 ยศ: นักสู้หน้าใหม่ (เพิ่งออกสตาร์ท)";
+    }
+
+    function updateDashboard() {
+      const total = EVENTS.length;
+      const doneCount = EVENTS.filter(e => !!doneMap[e.id]).length;
+      const pct = Math.round((doneCount / total) * 100);
+
+      document.getElementById("totalCount").textContent = total;
+      document.getElementById("doneCount").textContent = doneCount;
+      document.getElementById("progressPct").textContent = pct + "%";
+      document.getElementById("progressFill").style.width = pct + "%";
+      document.getElementById("warriorRank").textContent = getWarriorRank(pct);
+      document.getElementById("streakPill").textContent = `🔥 พิชิตแล้ว ${doneCount} ภารกิจ`;
+
+      const phases = [
+        { key: "phase1", label: "เฟส 1" },
+        { key: "phase2", label: "เฟส 2" },
+        { key: "phase3", label: "เฟส 3" },
+        { key: "phase4", label: "เฟส 4" }
+      ];
+      const miniHtml = phases.map(p => {
+        const list = EVENTS.filter(e => e.category === p.key);
+        const done = list.filter(e => !!doneMap[e.id]).length;
+        return `
+          <div class="mini-stat">
+            <div class="mini-stat-title">${p.label}</div>
+            <div class="mini-stat-val">${done}/${list.length}</div>
+          </div>
+        `;
+      }).join("");
+      document.getElementById("phaseMiniStats").innerHTML = miniHtml;
+    }
+
+    function renderTodayCard() {
+      const todayISO = getLocalTodayISO();
+      let todayEvents = EVENTS.filter(e => e.isoDate === todayISO);
+      let labelText = "🔥 ภารกิจเดือดวันนี้";
+
+      if (todayEvents.length === 0) {
+        const nextEv = EVENTS.find(e => e.isoDate >= todayISO && !doneMap[e.id]) || EVENTS.find(e => !doneMap[e.id]);
+        if (nextEv) {
+          todayEvents = [nextEv];
+          labelText = "🎯 ภารกิจถัดไปที่รอพิชิต";
+        }
+      }
+
+      const container = document.getElementById("todaySection");
+      if (todayEvents.length === 0) {
+        container.innerHTML = `
+          <div class="today-card done">
+            <div class="today-pill">🏆 MISSION COMPLETE 100%</div>
+            <h2 class="today-title">คุณพิชิตครบทุกภารกิจแล้ว! พร้อมลงสนามคว้าอันดับ 1!</h2>
+          </div>
+        `;
+        return;
+      }
+
+      const cardsHtml = todayEvents.map(ev => {
+        const isDone = !!doneMap[ev.id];
+        return `
+          <div class="today-card ${isDone ? "done" : ""}">
+            <div class="today-meta">
+              <span class="today-pill">${ev.thaiDate}</span>
+              <span class="time-badge">🕒 ${ev.timeLabel}</span>
+              <span class="phase-badge bg-${ev.category}">${ev.phase}</span>
+            </div>
+            <h2 class="today-title">${ev.subject}</h2>
+            <p class="today-desc">${ev.description}</p>
+            <button class="btn-today-toggle" onclick="toggleDone('${ev.id}')">
+              ${isDone ? "✓ พิชิตภารกิจนี้แล้ว! (แตะเพื่อยกเลิก)" : "🥊 แตะเพื่อพิชิตภารกิจนี้ (ทำแล้ว)"}
+            </button>
+          </div>
+        `;
+      }).join("");
+
+      container.innerHTML = `
+        <div class="section-label">
+          <span>${labelText}</span>
+        </div>
+        ${cardsHtml}
+      `;
+    }
+
+    function renderList() {
+      const todayISO = getLocalTodayISO();
+      const q = state.query.trim().toLowerCase();
+
+      const filtered = EVENTS.filter(ev => {
+        if (state.month !== "all" && ev.monthKey !== state.month) return false;
+        if (state.cat !== "all" && ev.category !== state.cat) return false;
+        const isDone = !!doneMap[ev.id];
+        if (state.status === "todo" && isDone) return false;
+        if (state.status === "done" && !isDone) return false;
+        if (q) {
+          const hay = (ev.subject + " " + ev.description + " " + ev.thaiDate + " " + ev.phase + " " + (notesMap[ev.id] || "")).toLowerCase();
+          if (!hay.includes(q)) return false;
+        }
+        return true;
+      });
+
+      const container = document.getElementById("listContainer");
+      if (filtered.length === 0) {
+        container.innerHTML = `
+          <div class="empty-state">
+            <div style="font-size:32px;margin-bottom:8px;">📭</div>
+            <div style="font-weight:700;color:var(--text);">ไม่พบรายการตามตัวกรองที่เลือก</div>
+            <div style="font-size:13px;margin-top:4px;">ลองเปลี่ยนหมวดหรือล้างคำค้นหาดูนะครับ</div>
+          </div>
+        `;
+        return;
+      }
+
+      const groups = {};
+      const monthOrder = [];
+      filtered.forEach(ev => {
+        if (!groups[ev.monthKey]) {
+          groups[ev.monthKey] = { label: ev.monthLabel, items: [] };
+          monthOrder.push(ev.monthKey);
+        }
+        groups[ev.monthKey].items.push(ev);
+      });
+
+      const fullMonthNames = {
+        "2026-12": "ธันวาคม 2569",
+        "2027-01": "มกราคม 2570",
+        "2027-02": "กุมภาพันธ์ 2570",
+        "2027-03": "มีนาคม 2570"
+      };
+
+      let html = "";
+      monthOrder.forEach(mKey => {
+        const g = groups[mKey];
+        const mDone = g.items.filter(e => !!doneMap[e.id]).length;
+        html += `
+          <div class="month-group-title">
+            <span>📅 ${fullMonthNames[mKey] || g.label}</span>
+            <span class="month-count">พิชิตแล้ว ${mDone} / ${g.items.length}</span>
+          </div>
+          <div class="task-list">
+        `;
+
+        g.items.forEach(ev => {
+          const isDone = !!doneMap[ev.id];
+          const isToday = ev.isoDate === todayISO;
+          const noteText = notesMap[ev.id] || "";
+          const escapedNote = noteText.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+
+          html += `
+            <article class="task-card cat-${ev.category} ${isDone ? "is-done" : ""} ${isToday ? "is-today-row" : ""}" id="card_${ev.id}">
+              <div class="task-main">
+                <button class="check-btn" onclick="toggleDone('${ev.id}')" aria-label="ทำแล้ว">✓</button>
+                <div class="task-body">
+                  <div class="task-meta">
+                    <span class="date-badge">${isToday ? "🔥 วันนี้ • " : ""}${ev.thaiDate}</span>
+                    <span class="time-badge">🕒 ${ev.timeLabel}</span>
+                    <span class="phase-badge bg-${ev.category}">${ev.phase}</span>
+                  </div>
+                  <h3 class="task-title">${ev.subject}</h3>
+                  <p class="task-desc">${ev.description}</p>
+                  ${noteText ? `<div class="saved-note-preview">📝 ${escapedNote}</div>` : ""}
+                </div>
+              </div>
+              <div class="task-actions">
+                <button class="note-btn" onclick="toggleNoteBox('${ev.id}')">
+                  ✏️ ${noteText ? "แก้ไขโน้ต/คะแนน" : "เพิ่มโน้ต / คะแนน"}
+                </button>
+                <button class="done-pill-btn" onclick="toggleDone('${ev.id}')">
+                  ${isDone ? "✓ พิชิตแล้ว" : "ทำแล้ว"}
+                </button>
+              </div>
+              <div class="note-box" id="notebox_${ev.id}">
+                <textarea class="note-input" id="noteinput_${ev.id}" placeholder="เช่น Mock ได้ 86/100 หรือจดมาตราที่ต้องทวนซ้ำ..." oninput="saveNote('${ev.id}', this.value)">${escapedNote}</textarea>
+              </div>
+            </article>
+          `;
+        });
+
+        html += `</div>`;
+      });
+
+      container.innerHTML = html;
+    }
+
+    const WIN_MSGS = [
+      "🔥 สุดยอด! พิชิตไปอีก 1 ด่าน เข้าใกล้ที่ 1 อีกก้าว!",
+      "🥊 น็อกเอาต์ภารกิจนี้เรียบร้อย! วินัยระดับแชมป์!",
+      "🏆 เยี่ยมมาก! คู่แข่งตามไม่ทันแล้ว!",
+      "⚡ พลังความพร้อมเพิ่มขึ้นอีกขั้น ลุยต่อ!"
+    ];
+
+    window.toggleDone = function(id) {
+      if (doneMap[id]) {
+        delete doneMap[id];
+        showToast("ยกเลิกสถานะพิชิตแล้ว");
+      } else {
+        doneMap[id] = true;
+        showToast(WIN_MSGS[Math.floor(Math.random() * WIN_MSGS.length)]);
+      }
+      saveState();
+      updateDashboard();
+      renderTodayCard();
+      renderList();
+    };
+
+    window.toggleNoteBox = function(id) {
+      const box = document.getElementById("notebox_" + id);
+      box.classList.toggle("open");
+      if (box.classList.contains("open")) {
+        document.getElementById("noteinput_" + id).focus();
+      }
+    };
+
+    window.saveNote = function(id, val) {
+      const trimmed = val.trim();
+      if (trimmed) {
+        notesMap[id] = val;
+      } else {
+        delete notesMap[id];
+      }
+      saveState();
+    };
+
+    document.getElementById("monthChips").addEventListener("click", (e) => {
+      const btn = e.target.closest(".chip");
+      if (!btn) return;
+      document.querySelectorAll("#monthChips .chip").forEach(c => c.classList.remove("active"));
+      btn.classList.add("active");
+      state.month = btn.dataset.month;
+      renderList();
+    });
+
+    document.getElementById("catChips").addEventListener("click", (e) => {
+      const btn = e.target.closest(".chip");
+      if (!btn) return;
+      document.querySelectorAll("#catChips .chip").forEach(c => c.classList.remove("active"));
+      btn.classList.add("active");
+      state.cat = btn.dataset.cat;
+      renderList();
+    });
+
+    document.getElementById("statusTabs").addEventListener("click", (e) => {
+      const btn = e.target.closest(".status-btn");
+      if (!btn) return;
+      document.querySelectorAll("#statusTabs .status-btn").forEach(c => c.classList.remove("active"));
+      btn.classList.add("active");
+      state.status = btn.dataset.status;
+      renderList();
+    });
+
+    document.getElementById("searchInput").addEventListener("input", (e) => {
+      state.query = e.target.value;
+      renderList();
+    });
+
+    document.getElementById("btnExport").addEventListener("click", () => {
+      const payload = {
+        exportedAt: new Date().toISOString(),
+        doneMap,
+        notesMap
+      };
+      const blob = new Blob([JSON.stringify(payload, null, 2)], { type: "application/json" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "excise_fighting_backup.json";
+      a.click();
+      URL.revokeObjectURL(url);
+      showToast("💾 สำรองข้อมูลความคืบหน้าเรียบร้อย");
+    });
+
+    document.getElementById("btnImport").addEventListener("click", () => {
+      document.getElementById("importFile").click();
+    });
+
+    document.getElementById("importFile").addEventListener("change", (e) => {
+      const file = e.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (ev) => {
+        try {
+          const data = JSON.parse(ev.target.result);
+          if (data.doneMap) doneMap = data.doneMap;
+          if (data.notesMap) notesMap = data.notesMap;
+          saveState();
+          updateDashboard();
+          renderTodayCard();
+          renderList();
+          showToast("📂 นำเข้าข้อมูลสำเร็จ! พร้อมลุยต่อ");
+        } catch (err) {
+          alert("ไฟล์ไม่ถูกต้อง กรุณาเลือกไฟล์สำรอง .json");
+        }
+      };
+      reader.readAsText(file);
+      e.target.value = "";
+    });
+
+    document.getElementById("btnReset").addEventListener("click", () => {
+      if (confirm("ต้องการล้างสถานะ 'พิชิตแล้ว' และโน้ตทั้งหมดใช่หรือไม่?")) {
+        doneMap = {};
+        notesMap = {};
+        saveState();
+        updateDashboard();
+        renderTodayCard();
+        renderList();
+        showToast("ล้างข้อมูลทั้งหมดเรียบร้อย");
+      }
+    });
+
+    updateCountdown();
+    updateDashboard();
+    renderTodayCard();
+    renderList();
+  </script>
+</body>
+</html>
